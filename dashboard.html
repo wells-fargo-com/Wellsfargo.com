@@ -246,32 +246,50 @@ body {
     z-index: 100;
 }
 
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 390px;
+    background: #FDF8F3; /* Matches the original minimal beige */
+    border-top: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0 16px;
+    z-index: 100;
+}
+
 .nav-item {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 4px;
     font-size: 11px;
-    color: #6b7280;
+    color: #333;
     background: none;
     border: none;
     cursor: pointer;
     width: 20%;
+    font-weight: 500;
 }
 
 .nav-item.active {
-    color: #c41230;
+    color: #c41230; /* Wells Fargo red */
 }
 
 .nav-icon {
-    font-size: 22px;
+    width: 26px;
+    height: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.disclaimer {
-    text-align: center;
-    font-size: 11px;
-    color: #9ca3af;
-    padding: 16px;
+.nav-icon svg {
+    width: 24px;
+    height: 24px;
 }
 
 /* Modal */
@@ -436,14 +454,62 @@ body {
         </div>
     </div>
 
-    <!-- Bottom Navigation -->
-    <div class="bottom-nav">
-        <button class="nav-item active" onclick="showPage('accounts')"><div class="nav-icon">🏠</div><div>Accounts</div></button>
-        <button class="nav-item" onclick="showPage('deposit')"><div class="nav-icon">📷</div><div>Deposit</div></button>
-        <button class="nav-item" onclick="showPage('transfer')"><div class="nav-icon">💸</div><div>Pay & Transfer</div></button>
-        <button class="nav-item" onclick="showPage('explore')"><div class="nav-icon">🧭</div><div>Explore</div></button>
-        <button class="nav-item" onclick="showPage('menu')"><div class="nav-icon">☰</div><div>Menu</div></button>
-    </div>
+    <!-- Bottom Navigation - Minimal Version -->
+<div class="bottom-nav">
+    <button class="nav-item active" onclick="showPage('accounts')">
+        <div class="nav-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+            </svg>
+        </div>
+        <div>Accounts</div>
+    </button>
+
+    <button class="nav-item" onclick="showPage('deposit')">
+        <div class="nav-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="12" y1="18" x2="12" y2="12"/>
+                <line x1="9" y1="15" x2="15" y2="15"/>
+            </svg>
+        </div>
+        <div>Deposit</div>
+    </button>
+
+    <button class="nav-item" onclick="showPage('transfer')">
+        <div class="nav-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 8v8"/>
+                <path d="M9 11h6"/>
+                <path d="M8 7h2"/>
+                <path d="M14 7h2"/>
+            </svg>
+        </div>
+        <div>Pay & Transfer</div>
+    </button>
+
+    <button class="nav-item" onclick="showPage('explore')">
+        <div class="nav-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="10"/>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+            </svg>
+        </div>
+        <div>Explore</div>
+    </button>
+
+    <button class="nav-item" onclick="showPage('menu')">
+        <div class="nav-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="3" y1="12" x2="21" y2="12"/>
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+        </div>
+        <div>Menu</div>
+    </button>
 </div>
 
 <!-- Locked Popup -->
