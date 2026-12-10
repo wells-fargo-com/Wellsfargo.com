@@ -238,22 +238,7 @@ body {
     transform: translateX(-50%);
     width: 100%;
     max-width: 390px;
-    background: white;
-    border-top: 1px solid #e5e7eb;
-    display: flex;
-    justify-content: space-around;
-    padding: 10px 0 18px;
-    z-index: 100;
-}
-
-.bottom-nav {
-    position: fixed;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 100%;
-    max-width: 390px;
-    background: #FDF8F3; /* Matches the original minimal beige */
+    background: #FDF8F3;
     border-top: 1px solid #e5e7eb;
     display: flex;
     justify-content: space-around;
@@ -276,7 +261,7 @@ body {
 }
 
 .nav-item.active {
-    color: #c41230; /* Wells Fargo red */
+    color: #c41230;
 }
 
 .nav-icon {
@@ -467,11 +452,11 @@ body {
 
     <button class="nav-item" onclick="showPage('deposit')">
         <div class="nav-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
                 <polyline points="14 2 14 8 20 8"/>
                 <line x1="12" y1="18" x2="12" y2="12"/>
-                <line x1="9" y1="15" x2="15" y2="15"/>
+                <polyline points="9 15 12 12 15 15"/>
             </svg>
         </div>
         <div>Deposit</div>
@@ -479,12 +464,10 @@ body {
 
     <button class="nav-item" onclick="showPage('transfer')">
         <div class="nav-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <circle cx="12" cy="12" r="10"/>
-                <path d="M12 8v8"/>
-                <path d="M9 11h6"/>
-                <path d="M8 7h2"/>
-                <path d="M14 7h2"/>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <circle cx="12" cy="12" r="9"/>
+                <text x="12" y="16" text-anchor="middle" font-size="11" font-weight="600" fill="currentColor" stroke="none">$</text>
+                <path d="M7 9h2M15 9h2" stroke-width="1.5"/>
             </svg>
         </div>
         <div>Pay & Transfer</div>
@@ -492,8 +475,8 @@ body {
 
     <button class="nav-item" onclick="showPage('explore')">
         <div class="nav-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <circle cx="12" cy="12" r="10"/>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <circle cx="12" cy="12" r="9"/>
                 <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
             </svg>
         </div>
@@ -503,15 +486,14 @@ body {
     <button class="nav-item" onclick="showPage('menu')">
         <div class="nav-icon">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <line x1="3" y1="12" x2="21" y2="12"/>
-                <line x1="3" y1="6" x2="21" y2="6"/>
-                <line x1="3" y1="18" x2="21" y2="18"/>
+                <line x1="4" y1="6" x2="20" y2="6"/>
+                <line x1="4" y1="12" x2="20" y2="12"/>
+                <line x1="4" y1="18" x2="20" y2="18"/>
             </svg>
         </div>
         <div>Menu</div>
     </button>
 </div>
-
 <!-- Locked Popup -->
 <div class="modal" id="lockedModal">
     <div class="modal-content">
